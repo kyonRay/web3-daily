@@ -6,7 +6,14 @@
     <description>每日精选全球 Web3 与宏观财经资讯</description>
     <language>zh-cn</language>
     <atom:link href="https://kyonray.github.io/web3-daily/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 28 Nov 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 00:00:00 +0800</lastBuildDate>
+    <item>
+      <title>Web3 日报｜2026-11-29 星期日</title>
+      <link>https://kyonray.github.io/web3-daily/2026-11-29.html</link>
+      <guid isPermaLink="true">https://kyonray.github.io/web3-daily/2026-11-29.html</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0800</pubDate>
+      <description>昨报把周末写成两道仍待检验的题：价格能不能留在 58,910 美元之上，并重新靠近 62,000 美元；以及周五尚未闭合的 ETF 分项，会不会把 11 月已经很难看的赎回纪录再改写一截。价格这边，答案先出来了半截。CoinGecko 显示，本稿时比特币约 59,336 美元，24 小时约跌 0.78%，最高 60,204 美元、最低 58,932 美元。</description>
+    </item>
     <item>
       <title>Web3 日报｜2026-11-28 星期六</title>
       <link>https://kyonray.github.io/web3-daily/2026-11-28.html</link>
