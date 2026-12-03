@@ -6,7 +6,14 @@
     <description>每日精选全球 Web3 与宏观财经资讯</description>
     <language>zh-cn</language>
     <atom:link href="https://kyonray.github.io/web3-daily/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <item>
+      <title>Web3 日报｜2026-12-04 星期五</title>
+      <link>https://kyonray.github.io/web3-daily/2026-12-04.html</link>
+      <guid isPermaLink="true">https://kyonray.github.io/web3-daily/2026-12-04.html</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0800</pubDate>
+      <description>昨报里，比特币还贴在约 58,960 美元的下沿。12 月 3 日，抗量子恐慌改写了这根 K 线。Kraken 的 24 小时区间是 50,731.90–59,557.20 美元，现价约 53,072 美元，较昨报下跌约 10%；从当日高点到低点的回撤接近 15%，多头清算被报道超过 20 亿美元。价格后来从低点收回约 4.6%，但没有回到昨报附近。需要分清的是：市场把「需要加速迁移」读成了「现行算法已被攻破」。</description>
+    </item>
     <item>
       <title>Web3 日报｜2026-12-03 星期四</title>
       <link>https://kyonray.github.io/web3-daily/2026-12-03.html</link>
