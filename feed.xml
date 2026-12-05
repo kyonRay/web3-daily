@@ -6,7 +6,14 @@
     <description>每日精选全球 Web3 与宏观财经资讯</description>
     <language>zh-cn</language>
     <atom:link href="https://kyonray.github.io/web3-daily/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 05 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <item>
+      <title>Web3 日报｜2026-12-06 星期日</title>
+      <link>https://kyonray.github.io/web3-daily/2026-12-06.html</link>
+      <guid isPermaLink="true">https://kyonray.github.io/web3-daily/2026-12-06.html</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0800</pubDate>
+      <description>昨报把 Kraken 的 42,500 美元写成「今天能核对的现货低点」，并说截稿价约 45,006 美元只说明低点被买回来一截。周日这一截也被打掉了。Kraken 的 24 小时区间是 40,702.60–46,172.30 美元，现价约 42,826 美元，较昨报再低约 4.8%；从 12 月 3 日高点 59,557.20 美元到今日低点，回撤约 31.7%。</description>
+    </item>
     <item>
       <title>Web3 日报｜2026-12-05 星期六</title>
       <link>https://kyonray.github.io/web3-daily/2026-12-05.html</link>
