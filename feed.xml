@@ -6,7 +6,14 @@
     <description>每日精选全球 Web3 与宏观财经资讯</description>
     <language>zh-cn</language>
     <atom:link href="https://kyonray.github.io/web3-daily/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <item>
+      <title>Web3 日报｜2026-12-16 星期三</title>
+      <link>https://kyonray.github.io/web3-daily/2026-12-16.html</link>
+      <guid isPermaLink="true">https://kyonray.github.io/web3-daily/2026-12-16.html</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0800</pubDate>
+      <description>比特币周三早间继续走低，截稿时 Kraken 报价约 44,279 美元，较昨报约 45,796 美元下跌约 3.3%，24 小时低点到了 43,636.70 美元。周二美国三大股指再度收跌，道指跌 1.62%，英伟达跌破 120 美元，美股走弱继续拖累加密市场。链上数据显示，这轮下跌的卖压已经从合约去杠杆转向现货主动卖出，K33 统计约 60.7% 的比特币流通供应处于亏损状态，为 2015 年以来最高。</description>
+    </item>
     <item>
       <title>Web3 日报｜2026-12-15 星期二</title>
       <link>https://kyonray.github.io/web3-daily/2026-12-15.html</link>
