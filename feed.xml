@@ -6,7 +6,14 @@
     <description>每日精选全球 Web3 与宏观财经资讯</description>
     <language>zh-cn</language>
     <atom:link href="https://kyonray.github.io/web3-daily/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <item>
+      <title>Web3 日报｜2026-12-18 星期五</title>
+      <link>https://kyonray.github.io/web3-daily/2026-12-18.html</link>
+      <guid isPermaLink="true">https://kyonray.github.io/web3-daily/2026-12-18.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
+      <description>量子计算威胁从远期讨论变成了直接定价变量。以太坊基金会研究员 Justin Drake 警告发现针对椭圆曲线密码学“更具破坏性的攻击”，敦促大型机构与 Tornado Cash 用户尽快迁移暴露公钥的资产；过去一个月已有超 100 万枚 BTC 转出量子风险地址，摩根大通直言比特币持仓已转入“极度看空”。</description>
+    </item>
     <item>
       <title>Web3 日报｜2026-12-17 星期四</title>
       <link>https://kyonray.github.io/web3-daily/2026-12-17.html</link>
