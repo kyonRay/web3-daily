@@ -132,7 +132,8 @@ img { max-width: 100%; height: auto; }
 .skip:focus { transform: none; }
 
 .wrap {
-  width: min(42rem, calc(100% - 1.5rem));
+  width: 66.666%;
+  max-width: none;
   margin-inline: auto;
 }
 
@@ -407,13 +408,24 @@ main { padding: 1.25rem 0 2.5rem; }
 .pager-gap { flex: 1; }
 .pager-next { margin-left: auto; }
 
-.toc { margin: 0 0 1.2rem; }
+/* Sample redesign: floating TOC in side gutter; body stays 2/3 page width */
+.toc {
+  margin: 0;
+  position: fixed;
+  top: calc(var(--mast) + 1rem);
+  left: 0.75rem;
+  width: calc((100% - 66.666%) / 2 - 1.5rem);
+  max-height: calc(100vh - var(--mast) - 2rem);
+  overflow: auto;
+  z-index: 4;
+}
 
 .toc-details {
   background: var(--paper);
   border: 1px solid var(--line);
   border-radius: 12px;
   padding: 0.35rem 0.85rem 0.5rem;
+  box-shadow: 0 8px 24px color-mix(in srgb, var(--ink) 8%, transparent);
 }
 
 .toc-details summary {
@@ -435,11 +447,19 @@ main { padding: 1.25rem 0 2.5rem; }
   padding: 0.2rem 0;
   text-decoration: none;
   color: var(--ink);
+  font-size: 0.875rem;
+  line-height: 1.35;
 }
 
 .toc a:hover { color: var(--accent); }
 
 .toc-l3 a { padding-left: 0.9rem; color: var(--muted); }
+
+/* Phone / narrow: hide TOC entirely */
+@media (max-width: 900px) {
+  .toc { display: none !important; }
+  .wrap { width: calc(100% - 1.5rem); }
+}
 
 .article {
   font-size: 1.0625rem;
@@ -594,7 +614,7 @@ main { padding: 1.25rem 0 2.5rem; }
 .fine { color: var(--faint); }
 
 @media (min-width: 720px) {
-  .wrap { width: min(42.5rem, calc(100% - 3rem)); }
+  .wrap { width: 66.666%; max-width: none; }
   main { padding-top: 1.75rem; }
   .article { font-size: 1.125rem; }
   .hero { padding: 1.35rem 1.4rem 1.3rem; }
@@ -618,4 +638,9 @@ main { padding: 1.25rem 0 2.5rem; }
   .wrap { width: auto; }
   .article a { color: #000; }
   .hero, .article blockquote, .table-wrap { box-shadow: none; }
+}
+
+/* Keep narrow screens (<900px) near full width; overrides the 720px 2/3 rule above */
+@media (max-width: 900px) {
+  .wrap { width: calc(100% - 1.5rem); }
 }
