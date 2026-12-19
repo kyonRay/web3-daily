@@ -6,7 +6,14 @@
     <description>每日精选全球 Web3 与宏观财经资讯</description>
     <language>zh-cn</language>
     <atom:link href="https://kyonray.github.io/web3-daily/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <item>
+      <title>Web3 日报｜2026-12-20 星期日</title>
+      <link>https://kyonray.github.io/web3-daily/2026-12-20.html</link>
+      <guid isPermaLink="true">https://kyonray.github.io/web3-daily/2026-12-20.html</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0800</pubDate>
+      <description>协议与规范：Shielded CSV 在比特币主网上线，账户状态和有效性证明放在链下，每次结算只在链上发布一个短承诺，1,000 笔支付在链上约留下 120 字节。比特币开发者 Matt Corallo 解释 Waystone 的定位变化：提案目标从“密码学灵活性”收缩为给想降低 secp256k1 依赖的持有者提供可选迁移路径。</description>
+    </item>
     <item>
       <title>Web3 日报｜2026-12-19 星期六</title>
       <link>https://kyonray.github.io/web3-daily/2026-12-19.html</link>
