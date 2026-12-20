@@ -6,7 +6,14 @@
     <description>每日精选全球 Web3 与宏观财经资讯</description>
     <language>zh-cn</language>
     <atom:link href="https://kyonray.github.io/web3-daily/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <item>
+      <title>Web3 日报｜2026-12-21 星期一</title>
+      <link>https://kyonray.github.io/web3-daily/2026-12-21.html</link>
+      <guid isPermaLink="true">https://kyonray.github.io/web3-daily/2026-12-21.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0800</pubDate>
+      <description>协议与规范：比特币抗量子方案的争论又往前走了一步。开发者 James O&#x27;Beirne 提出 Hashstone，允许新地址继续只用 secp256k1 签名；Waystone 联合作者 Pieter Wuille 认为大规模保留这种用法会带来“系统性风险”。Samson Mow 提出 Stonecover 折中方案，同时启用 bc1z 和 bc1r 两类地址；Saylor 则主张抗量子签名只作为可选方案。</description>
+    </item>
     <item>
       <title>Web3 日报｜2026-12-20 星期日</title>
       <link>https://kyonray.github.io/web3-daily/2026-12-20.html</link>
