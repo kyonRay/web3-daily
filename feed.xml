@@ -6,7 +6,14 @@
     <description>每日精选全球 Web3 与宏观财经资讯</description>
     <language>zh-cn</language>
     <atom:link href="https://kyonray.github.io/web3-daily/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <item>
+      <title>Web3 日报｜2026-12-22 星期二</title>
+      <link>https://kyonray.github.io/web3-daily/2026-12-22.html</link>
+      <guid isPermaLink="true">https://kyonray.github.io/web3-daily/2026-12-22.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0800</pubDate>
+      <description>协议与规范：以太坊开发者同意从 2027 年 1 月 26 日的 Glamsterdam 升级起，暂时停止对“冲突投票”验证者的罚没，以防未来量子攻击者伪造冲突投票，一次误罚多达约 13.1 万个验证者。Grayscale 把比特币的后量子迁移拆成四步，开发者计划在 2027 年 1 月底前发布完整规范。（见协议与规范） 客户端与开发工具：Besu 26.12.1 把主网 Amsterdam 分叉时间写进客户端，主网用户必须升级。</description>
+    </item>
     <item>
       <title>Web3 日报｜2026-12-21 星期一</title>
       <link>https://kyonray.github.io/web3-daily/2026-12-21.html</link>
