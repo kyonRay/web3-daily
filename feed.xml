@@ -6,7 +6,14 @@
     <description>每日精选全球 Web3 与宏观财经资讯</description>
     <language>zh-cn</language>
     <atom:link href="https://kyonray.github.io/web3-daily/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <item>
+      <title>Web3 日报｜2026-12-23 星期三</title>
+      <link>https://kyonray.github.io/web3-daily/2026-12-23.html</link>
+      <guid isPermaLink="true">https://kyonray.github.io/web3-daily/2026-12-23.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0800</pubDate>
+      <description>协议与规范：以太坊共识规范 v1.7.1 把 EIP-8560 写进 Gloas，从 Gloas 到 Izar 期间，含“冲突投票”罚没的区块无效。开发者同时公布 orb-devnet-1 草案，计划用约 7.5 万个验证者演练向后量子共识的迁移。Vitalik 提出“隐私账户抽象”，让一套安全策略私下控制用户的多个账户和隐私协议票据。</description>
+    </item>
     <item>
       <title>Web3 日报｜2026-12-22 星期二</title>
       <link>https://kyonray.github.io/web3-daily/2026-12-22.html</link>
