@@ -6,7 +6,14 @@
     <description>每日精选全球 Web3 与宏观财经资讯</description>
     <language>zh-cn</language>
     <atom:link href="https://kyonray.github.io/web3-daily/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <item>
+      <title>Web3 日报｜2026-12-24 星期四</title>
+      <link>https://kyonray.github.io/web3-daily/2026-12-24.html</link>
+      <guid isPermaLink="true">https://kyonray.github.io/web3-daily/2026-12-24.html</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0800</pubDate>
+      <description>协议与规范：以太坊核心开发者选定 PQ-Orbit（EIP-8558）作为 Hegotá 之后的 Izar 升级核心功能，共识规范 v1.7.2 已把该 EIP 写进 Izar，并重写了 Izar 的分叉过渡逻辑。Solana 草案 SIMD-0674 提出让验证者在链上登记地理位置。Vitalik 回应 EIP-8141 可能让账户受钱包控制的担忧，主张由钱包代码定义撤销规则。</description>
+    </item>
     <item>
       <title>Web3 日报｜2026-12-23 星期三</title>
       <link>https://kyonray.github.io/web3-daily/2026-12-23.html</link>
