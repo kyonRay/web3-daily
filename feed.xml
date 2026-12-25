@@ -6,7 +6,14 @@
     <description>每日精选全球 Web3 与宏观财经资讯</description>
     <language>zh-cn</language>
     <atom:link href="https://kyonray.github.io/web3-daily/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <item>
+      <title>Web3 日报｜2026-12-26 星期六</title>
+      <link>https://kyonray.github.io/web3-daily/2026-12-26.html</link>
+      <guid isPermaLink="true">https://kyonray.github.io/web3-daily/2026-12-26.html</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0800</pubDate>
+      <description>协议与规范：Cardano 请委托代表在 2027 年 1 月 24 日前表决宪法修正案，把 Dijkstra 升级计划引入的 15 项新参数纳入治理规则；通过需要 75% 的活跃委托投票权和宪法委员会 7 名成员中的 5 名同意。（见协议与规范） 客户端与开发工具：Lighthouse v9.0.0 和 Lodestar v2.1.0 都是强制升级，要求节点在 2027 年 1 月 7 日 EIP-8560 停用证明者罚没前完成升级，…</description>
+    </item>
     <item>
       <title>Web3 日报｜2026-12-25 星期五</title>
       <link>https://kyonray.github.io/web3-daily/2026-12-25.html</link>
