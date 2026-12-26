@@ -6,7 +6,14 @@
     <description>每日精选全球 Web3 与宏观财经资讯</description>
     <language>zh-cn</language>
     <atom:link href="https://kyonray.github.io/web3-daily/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 26 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <item>
+      <title>Web3 日报｜2026-12-27 星期日</title>
+      <link>https://kyonray.github.io/web3-daily/2026-12-27.html</link>
+      <guid isPermaLink="true">https://kyonray.github.io/web3-daily/2026-12-27.html</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0800</pubDate>
+      <description>客户端与开发工具：Teku 26.12.1 是主网用户的必要更新，须在 2027 年 1 月 7 日 epoch 501248 停用证明者罚没之前安装，并写入主网 Gloas 于 2027 年 1 月 26 日激活。（见客户端与开发工具） Layer2：zkLink 宣布关闭 Nova 网络，2027 年 1 月 25 日正式停止运营。Manta Pacific 因异常的近空区块暂停出块，Bithumb 随后暂停 MANTA 充提。</description>
+    </item>
     <item>
       <title>Web3 日报｜2026-12-26 星期六</title>
       <link>https://kyonray.github.io/web3-daily/2026-12-26.html</link>
