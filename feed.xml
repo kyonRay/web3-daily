@@ -6,7 +6,14 @@
     <description>每日精选全球 Web3 与宏观财经资讯</description>
     <language>zh-cn</language>
     <atom:link href="https://kyonray.github.io/web3-daily/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 27 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <item>
+      <title>Web3 日报｜2026-12-28 星期一</title>
+      <link>https://kyonray.github.io/web3-daily/2026-12-28.html</link>
+      <guid isPermaLink="true">https://kyonray.github.io/web3-daily/2026-12-28.html</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0800</pubDate>
+      <description>客户端与开发工具：Nimbus 共识客户端 v26.12.1 标为高紧急更新，主网、Hoodi 和 Sepolia 上的节点须在 2027 年 1 月 7 日停用证明者罚没前升级，并写入主网 Glamsterdam 的 epoch 505600。（见客户端与开发工具） Layer2：Manta Network 称 Manta Pacific 已全面恢复，区块生产和 RPC 访问重新开放，用户资金安全。</description>
+    </item>
     <item>
       <title>Web3 日报｜2026-12-27 星期日</title>
       <link>https://kyonray.github.io/web3-daily/2026-12-27.html</link>
