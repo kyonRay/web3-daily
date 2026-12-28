@@ -6,7 +6,14 @@
     <description>每日精选全球 Web3 与宏观财经资讯</description>
     <language>zh-cn</language>
     <atom:link href="https://kyonray.github.io/web3-daily/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 28 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <item>
+      <title>Web3 日报｜2026-12-29 星期二</title>
+      <link>https://kyonray.github.io/web3-daily/2026-12-29.html</link>
+      <guid isPermaLink="true">https://kyonray.github.io/web3-daily/2026-12-29.html</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0800</pubDate>
+      <description>协议与规范：以太坊后量子测试网 orb-devnet-1 已上线，接入 8 个共识客户端、51 个节点和 45,216 个验证者，模拟质押 2,280 万枚 ETH。本轮重点是收集各客户端的性能数据，为 Izar 之前调整 PQ Orbit 做准备。（见协议与规范） 客户端与开发工具：Bitget Wallet 称，第三方在 PyPI 和 npm 上传了仿冒其开源 AI 智能体工具的恶意包，包内有窃取私钥和替换转账地址的代码。</description>
+    </item>
     <item>
       <title>Web3 日报｜2026-12-28 星期一</title>
       <link>https://kyonray.github.io/web3-daily/2026-12-28.html</link>
