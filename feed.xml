@@ -6,7 +6,14 @@
     <description>每日精选全球 Web3 与宏观财经资讯</description>
     <language>zh-cn</language>
     <atom:link href="https://kyonray.github.io/web3-daily/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <item>
+      <title>Web3 日报｜2026-12-30 星期三</title>
+      <link>https://kyonray.github.io/web3-daily/2026-12-30.html</link>
+      <guid isPermaLink="true">https://kyonray.github.io/web3-daily/2026-12-30.html</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0800</pubDate>
+      <description>协议与规范：以太坊基金会发布公告，主网将于 2027 年 1 月 7 日 06:27:35 UTC（epoch 501248）通过 EIP-8560 暂时停用自动证明者罚没。节点和验证者须在此前升级共识客户端，基金会列出的可用版本包括 Prysm v7.5.0、Nimbus v26.12.1、Lighthouse v9.0.0 等。Vitalik 在 ACDT 第 109 次会议上表示，应加快共识层的后量子迁移，执行层维持现有进度。</description>
+    </item>
     <item>
       <title>Web3 日报｜2026-12-29 星期二</title>
       <link>https://kyonray.github.io/web3-daily/2026-12-29.html</link>
