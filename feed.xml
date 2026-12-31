@@ -6,7 +6,14 @@
     <description>每日精选全球 Web3 与宏观财经资讯</description>
     <language>zh-cn</language>
     <atom:link href="https://kyonray.github.io/web3-daily/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 00:00:00 +0800</lastBuildDate>
+    <item>
+      <title>Web3 日报｜2027-01-01 星期五</title>
+      <link>https://kyonray.github.io/web3-daily/2027-01-01.html</link>
+      <guid isPermaLink="true">https://kyonray.github.io/web3-daily/2027-01-01.html</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0800</pubDate>
+      <description>协议与规范：以太坊基金会宣布自 Heze 升级起停用新 0x00 验证者存款，Izar 将清退剩余 BLS 凭证，共识规范同步发布 v1.7.5 并把新存款合约 EIP-8394 纳入 Izar；比特币社区则围绕 P-521 + SHRINCS 回退与 Waystone 方案继续拉锯。</description>
+    </item>
     <item>
       <title>Web3 日报｜2026-12-31 星期四</title>
       <link>https://kyonray.github.io/web3-daily/2026-12-31.html</link>
