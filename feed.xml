@@ -6,7 +6,14 @@
     <description>每日精选全球 Web3 与宏观财经资讯</description>
     <language>zh-cn</language>
     <atom:link href="https://kyonray.github.io/web3-daily/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 01 Jan 2027 00:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 00:00:00 +0800</lastBuildDate>
+    <item>
+      <title>Web3 日报｜2027-01-02 星期六</title>
+      <link>https://kyonray.github.io/web3-daily/2027-01-02.html</link>
+      <guid isPermaLink="true">https://kyonray.github.io/web3-daily/2027-01-02.html</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0800</pubDate>
+      <description>协议与规范：以太坊后量子测试网 ORB Devnet 2 已上线并实现最终性，45,216 名验证者正在对 PQ Orbit 开展高投票数与延迟出块压力测试；比特币 2026 年开源提交数与活跃开发者数双双刷新 17 年纪录，抗量子议题讨论明显升温。</description>
+    </item>
     <item>
       <title>Web3 日报｜2027-01-01 星期五</title>
       <link>https://kyonray.github.io/web3-daily/2027-01-01.html</link>
